@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rick & Morty App</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- AXIOS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+  <main class="container">
+
+    <h1>Rick & Morty Characters</h1>
+
+    <!-- FILTROS -->
+    <section class="filters">
+
+      <label for="genderFilter">Filtrar por género:</label>
+
+      <select id="genderFilter">
+        <option value="all">Todos</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="unknown">Unknown</option>
+      </select>
+
+    </section>
+
+    <!-- INFORMACIÓN PAGINA -->
+    <section class="page-info">
+      <span id="pageIndicator">Página 1</span>
+    </section>
+
+    <!-- LOADING -->
+    <section id="loading" class="loading hidden">
+      Cargando personajes...
+    </section>
+
+    <!-- LISTA PERSONAJES -->
+    <ul id="character" class="character-list"></ul>
+
+    <!-- BOTONES -->
+    <section class="buttons">
+
+      <button id="prevButton">
+        Anterior
+      </button>
+
+      <button id="nextButton">
+        Siguiente
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
